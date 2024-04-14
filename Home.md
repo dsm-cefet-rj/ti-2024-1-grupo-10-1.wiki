@@ -5,5 +5,11 @@ Apresentaremos o projeto "Bike Sellers", que tem por objetivo ser uma plataforma
 * Natã Belo dos Santos Viana
 * Suellen de Souza Ribeiro
 
+## Desenvolvedores
+* Rodrigo Teixeira Parracho
+* João Pedro Jendiroba Paixão Corrêa
+* Gabriel Alves Giuliano
+* João Bello Accioly
+
 ## Professor responsável
 * Diogo Silveira Mendonça
