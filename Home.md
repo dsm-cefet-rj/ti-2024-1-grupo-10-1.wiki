@@ -8,7 +8,7 @@ Apresentaremos o projeto "Bike Sellers", que tem por objetivo ser uma plataforma
 ## Desenvolvedores
 * [Rodrigo Teixeira Parracho](https://github.com/RodrigoKasama)
 * [João Pedro Jendiroba Paixão Corrêa](https://github.com/joaopjpc)
-* Gabriel Alves Giuliano
+* [Gabriel Alves Giuliano](https://github.com/Gabriel-gag)
 * João Bello Accioly
 
 ## Professor responsável
