@@ -3,7 +3,7 @@ Apresentaremos o projeto "Bike Sellers", que tem por objetivo ser uma plataforma
 
 ## Gerência
 * [Natã Belo dos Santos Viana](https://github.com/natb3lo)
-* Suellen de Souza Ribeiro
+* [Suellen de Souza Ribeiro](https://github.com/SuellenSRibeiro)
 
 ## Desenvolvedores
 * Rodrigo Teixeira Parracho
